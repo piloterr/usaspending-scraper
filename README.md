@@ -69,7 +69,7 @@ response = requests.get(
     params={
         "query": "CONT_AWD_GSFC0198106DNAS526555_8000_-NONE-_-NONE-.",
     },
-    timeout=60,
+    timeout=120,
 )
 response.raise_for_status()
 data = response.json()
@@ -225,7 +225,7 @@ response = requests.get(
     params={
         "query": "software. An award URL returns 400.",
     },
-    timeout=60,
+    timeout=120,
 )
 response.raise_for_status()
 data = response.json()
