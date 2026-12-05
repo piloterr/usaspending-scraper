@@ -335,13 +335,13 @@ Example response from the API reference, abridged — real values depend on the 
 |---|---|---|
 | `results[]` | object[] |  |
 | `results[].url` | string |  |
-| `results[].city` | object |  |
-| `results[].state` | object |  |
+| `results[].city` | null |  |
+| `results[].state` | null |  |
 | `results[].award_id` | string |  |
 | `results[].end_date` | string |  |
-| `results[].psc_code` | object |  |
-| `results[].award_type` | object |  |
-| `results[].naics_code` | object |  |
+| `results[].psc_code` | null |  |
+| `results[].award_type` | null |  |
+| `results[].naics_code` | null |  |
 | `results[].start_date` | string |  |
 | `results[].description` | string |  |
 | `results[].award_amount` | integer |  |
@@ -355,8 +355,8 @@ Example response from the API reference, abridged — real values depend on the 
 | `pagination.next` | string |  |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
-| `pagination.total_pages` | object |  |
-| `pagination.total_results` | object |  |
+| `pagination.total_pages` | null |  |
+| `pagination.total_results` | null |  |
 
 ## Code examples in other languages
 
