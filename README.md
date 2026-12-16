@@ -15,8 +15,8 @@ Use it for lead generation, CRM enrichment, market mapping, investment research 
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [USAspending Award API](#usaspending-award-api) | `/v2/usaspending/award` | 1 | Fetch one US federal award by its generated id or by a usaspending.gov award URL. Amounts are a number plus a display string. |
-| [USAspending Search API](#usaspending-search-api) | `/v2/usaspending/search` | 1 | Search US federal awards by keyword. award_type selects one group |
+| [USAspending Award API](#usaspending-award-api) | `/v2/usaspending/award` | 100 | Fetch one US federal award by its generated id or by a usaspending.gov award URL. Amounts are a number plus a display string. |
+| [USAspending Search API](#usaspending-search-api) | `/v2/usaspending/search` | 100 | Search US federal awards by keyword. award_type selects one group |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Fetch one US federal award by its generated id or by a usaspending.gov award URL. Amounts are a number plus a display string.
 
-`GET | POST https://api.piloterr.com/v2/usaspending/award` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/usaspending/award` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -203,7 +203,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search US federal awards by keyword. award_type selects one group: contract (default), grant, idv, or loan. Amounts are a number plus a display string.
 
-`GET | POST https://api.piloterr.com/v2/usaspending/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/usaspending/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -400,7 +400,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/usaspending/award` **1**, `/v2/usaspending/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/usaspending/award` **100**, `/v2/usaspending/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the USAspending API return?
 
