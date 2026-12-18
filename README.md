@@ -8,15 +8,15 @@
 
 The **Piloterr USAspending Scraper API** lets you extract public data from USAspending as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **USAspending Award API** — Fetch one US federal award by its generated id or by a usaspending.gov award URL.
-- **USAspending Search API** — Search US federal awards by keyword.
+- **USAspending Award API** — USAspending award API: fetch one US federal award by its generated ID or award URL, with the obligated amount as a number and as dollar text.
+- **USAspending Search API** — USAspending search API: search US federal awards by keyword and type (contract, grant, IDV or loan), with award amounts and pagination.
 
 Use it for lead generation, CRM enrichment, market mapping, investment research or job market analytics.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [USAspending Award API](#usaspending-award-api) | `/v2/usaspending/award` | 100 | Fetch one US federal award by its generated id or by a usaspending.gov award URL. Amounts are a number plus a display string. |
-| [USAspending Search API](#usaspending-search-api) | `/v2/usaspending/search` | 100 | Search US federal awards by keyword. award_type selects one group |
+| [USAspending Award API](#usaspending-award-api) | `/v2/usaspending/award` | 100 | USAspending award API |
+| [USAspending Search API](#usaspending-search-api) | `/v2/usaspending/search` | 100 | USAspending search API |
 
 ## Table of contents
 
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 ## USAspending Award API
 
-Fetch one US federal award by its generated id or by a usaspending.gov award URL. Amounts are a number plus a display string.
+USAspending award API: fetch one US federal award by its generated ID or award URL, with the obligated amount as a number and as dollar text.
 
 `GET | POST https://api.piloterr.com/v2/usaspending/award` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -201,7 +201,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## USAspending Search API
 
-Search US federal awards by keyword. award_type selects one group: contract (default), grant, idv, or loan. Amounts are a number plus a display string.
+USAspending search API: search US federal awards by keyword and type (contract, grant, IDV or loan), with award amounts and pagination.
 
 `GET | POST https://api.piloterr.com/v2/usaspending/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -387,6 +387,7 @@ Ready-to-run examples live in the [`examples/`](examples) folder. Each one reads
 - **Pay per request** — transparent credit cost per endpoint, failed requests are retried for you.
 - **One API key, hundreds of sources** — USAspending plus many other e-commerce, search and company data endpoints in the [Piloterr library](https://www.piloterr.com/library).
 - **Any language** — plain HTTPS + JSON, with examples for Python, TypeScript, cURL, PHP, C#, Go, Java, Ruby and Node.js.
+- **Run it over a list** — [Piloterr Dataflow](https://github.com/piloterr/dataflow) calls this API for every row of a CSV or a list, once or on a schedule, and returns the results as a file, an alert or a webhook.
 
 ## FAQ
 
