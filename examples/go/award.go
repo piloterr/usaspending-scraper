@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "CONT_AWD_GSFC0198106DNAS526555_8000_-NONE-_-NONE-.")
+	params.Set("query", "CONT_AWD_GSFC0198106DNAS526555_8000_-NONE-_-NONE-")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/usaspending/award?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))

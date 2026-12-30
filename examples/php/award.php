@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php award.php
 
 $params = http_build_query([
-    'query' => 'CONT_AWD_GSFC0198106DNAS526555_8000_-NONE-_-NONE-.',
+    'query' => 'CONT_AWD_GSFC0198106DNAS526555_8000_-NONE-_-NONE-',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/usaspending/award?' . $params);

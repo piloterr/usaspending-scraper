@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "software. An award URL returns 400.")
+	params.Set("query", "software")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/usaspending/search?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))

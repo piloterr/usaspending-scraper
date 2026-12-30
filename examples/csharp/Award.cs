@@ -10,7 +10,7 @@ using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(120) };
 http.DefaultRequestHeaders.Add("x-api-key", apiKey);
 
 var query =
-    "query=" + Uri.EscapeDataString("CONT_AWD_GSFC0198106DNAS526555_8000_-NONE-_-NONE-.");
+    "query=" + Uri.EscapeDataString("CONT_AWD_GSFC0198106DNAS526555_8000_-NONE-_-NONE-");
 
 var response = await http.GetAsync("https://api.piloterr.com/v2/usaspending/award?" + query);
 var body = await response.Content.ReadAsStringAsync();

@@ -5,7 +5,7 @@ require "net/http"
 require "uri"
 
 uri = URI("https://api.piloterr.com/v2/usaspending/award")
-uri.query = URI.encode_www_form('query' => 'CONT_AWD_GSFC0198106DNAS526555_8000_-NONE-_-NONE-.')
+uri.query = URI.encode_www_form('query' => 'CONT_AWD_GSFC0198106DNAS526555_8000_-NONE-_-NONE-')
 
 request = Net::HTTP::Get.new(uri)
 request["x-api-key"] = ENV.fetch("PILOTERR_API_KEY")

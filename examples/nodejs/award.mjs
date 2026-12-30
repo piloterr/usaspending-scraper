@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node award.mjs
 
 const params = new URLSearchParams({
-  "query": "CONT_AWD_GSFC0198106DNAS526555_8000_-NONE-_-NONE-.",
+  "query": "CONT_AWD_GSFC0198106DNAS526555_8000_-NONE-_-NONE-",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/usaspending/award?${params}`, {

@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php search.php
 
 $params = http_build_query([
-    'query' => 'software. An award URL returns 400.',
+    'query' => 'software',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/usaspending/search?' . $params);

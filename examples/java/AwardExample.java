@@ -14,7 +14,7 @@ public class AwardExample {
     }
 
     public static void main(String[] args) throws Exception {
-        String query = "query=" + enc("CONT_AWD_GSFC0198106DNAS526555_8000_-NONE-_-NONE-.");
+        String query = "query=" + enc("CONT_AWD_GSFC0198106DNAS526555_8000_-NONE-_-NONE-");
 
         HttpRequest request = HttpRequest.newBuilder()
             .uri(URI.create("https://api.piloterr.com/v2/usaspending/award?" + query))

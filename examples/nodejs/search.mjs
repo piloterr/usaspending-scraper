@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node search.mjs
 
 const params = new URLSearchParams({
-  "query": "software. An award URL returns 400.",
+  "query": "software",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/usaspending/search?${params}`, {
